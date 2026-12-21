@@ -18,7 +18,7 @@ import java.util.List;
 @RequestMapping("/api/transacoes")
 public class TransacaoController {
 
-    private final TransacaoRepository transacaoRepository;
+    private final TransacaoService transacaoService;
 
     public TransacaoController(TransacaoRepository transacaoRepository) {
         this.transacaoRepository = transacaoRepository;
